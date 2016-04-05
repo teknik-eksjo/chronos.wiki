@@ -2,10 +2,10 @@ This page describes our initial thoughts on how end-users interact with the app.
 
 ## The User's Workflow
 ### 1. Login
-![Login view](https://i.imgur.com/LuVUGwH)
+![Login view](https://i.imgur.com/LuVUGwH.jpg)
 
 ### 2. Read Instructions
-![Instructions view](https://i.imgur.com/3qkADvQ)
+![Instructions view](https://i.imgur.com/3qkADvQ.jpg)
 
 ### 3. Enter Base Schedule
 ![Base schedule view](https://i.imgur.com/7IOxhJK.jpg)
