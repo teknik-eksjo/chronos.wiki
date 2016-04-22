@@ -1,7 +1,8 @@
 ## Project setup
-For full reference, view `DEVELOPMENT.rst` instructions in project root
 1. **Fork** the repository
 2. **Clone** the repository to your local environment
+
+For full reference, view `DEVELOPMENT.rst` instructions in project root
 
 ---
 
