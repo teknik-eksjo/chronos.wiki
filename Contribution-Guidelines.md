@@ -24,6 +24,19 @@ For full reference, view `DEVELOPMENT.rst` instructions in project root
 2. Run the linter
 
 ---
+## When you are working on a solution
+If you are working on a feature or fix, and want to get latest changes from the develop branch:
+
+1. `git checkout develop`
+2. `git pull upstream develop`
+3. `git checkout x/y`(eg. feature/xx-xx)
+4. `git rebase develop`
+
+[To use rebase is an recommended practice, instead of merging from develop to your current branch.](https://www.atlassian.com/git/tutorials/merging-vs-rebasing/the-golden-rule-of-rebasing)
+
+**Notice**: To use rebase if same files are changed on your current branch and the develop branch is not recommended. This may break things. 
+
+---
 
 ## When you're done
 1. **Push** your branch **to origin** (your fork on GitHub)
